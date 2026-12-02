@@ -1,2 +1,1 @@
-pnpm = "latest"
 node = "~24"
