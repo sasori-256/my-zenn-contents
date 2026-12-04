@@ -4,7 +4,7 @@ emoji: "☄️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["architecture", "Game", "MVC", "Java", "Swing"]
 published: true
-published_at: 2026-12-5 00:00
+published_at: 2026-12-05 00:00
 ---
 
 :::message
