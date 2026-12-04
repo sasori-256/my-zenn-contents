@@ -3,7 +3,8 @@ title: "【おい、MVCに騙されるな】メディプロのゲーム制作を
 emoji: "☄️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["architecture", "Game", "MVC", "Java", "Swing"]
-published: false
+published: true
+published_at: 2026-12-5 00:00
 ---
 
 :::message
